@@ -1,0 +1,2 @@
+# EC2-START-AND-STOP-BY-LAMBDA-EVENTBRIDGE-FOR-COST-OPTIMIZATION
+https://claude.ai/public/artifacts/55a4b642-aafb-468e-a405-c7a49f86ec70
